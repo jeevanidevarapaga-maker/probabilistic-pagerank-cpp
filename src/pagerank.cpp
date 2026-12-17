@@ -54,6 +54,7 @@ vector<double> compute_pagerank(unordered_map<int, vector<int>> nodes, map<int, 
 
         if (norm < tol)
         {
+            I = I_new;
             break;
         }
 
